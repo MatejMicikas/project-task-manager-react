@@ -12,7 +12,7 @@ logic.
 
 ## Live Preview
 
-*(Add your Vercel deployment URL here)*
+https://project-task-manager-react.vercel.app/
 
 ------------------------------------------------------------------------
 
